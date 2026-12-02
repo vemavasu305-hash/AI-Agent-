@@ -1,0 +1,8 @@
+gradio>=5.0,<6.0
+numpy>=1.26,<3.0
+pypdf>=5.0,<7.0
+python-docx>=1.1,<2.0
+sentence-transformers>=3.0,<6.0
+scikit-learn>=1.4,<2.0
+transformers>=4.41,<5.0
+torch>=2.2
